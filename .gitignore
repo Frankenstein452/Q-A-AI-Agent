@@ -1,0 +1,6 @@
+venv/
+GarbageCode/
+embeddings/
+nvenv/
+.gradio/
+docs/
