@@ -125,14 +125,3 @@ Save Twilio & Stripe API documentation markdown file inside docs/ then Embedding
 
 # or ask relavant qestions
 ```
-
-## 📬 Contact
-Rayhan Khan
-
-📧 Personal     : rayhan.khan.2192@gmail.com
-
-📧 Institutional : rayhan35-831@diu.edu.bd
-
-[🔗 LinkedIn Profile](https://www.linkedin.com/in/rayhankhan2192/)
-
-[🔗 GitHub Profile](https://github.com/rayhankhan2192)
